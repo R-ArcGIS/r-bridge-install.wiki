@@ -1,34 +1,5 @@
-Geoprocessing background
-========================
-
- - [Geoprocessing environment settings](http://pro.arcgis.com/en/pro-app/tool-reference/environment-settings/what-is-a-geoprocessing-environment.htm)
- - [Writing messages in script tools](http://desktop.arcgis.com/en/desktop/latest/analyze/creating-tools/writing-messages-in-script-tools.htm)
- - [Controlling the progress dialog box](http://desktop.arcgis.com/en/desktop/latest/analyze/creating-tools/controlling-the-progress-dialog-box.htm)
-
-Messages comparison:
-
-R method | ArcPy method
--------- | ------------
-`arc.progress_pos()` | `arcpy.SetProgressPosition()`
-`arc.progress_msg()` | `arcpy.SetProgressorLabel()`
-`print()` or `cat()` | `arcpy.AddMessage()`
-`warning()` | `arcpy.AddWarning()`
-`stop()` | `arcpy.AddError()`
-`message()` | `arcpy.AddWarning()`
-
-From R:
-> ‘message’ is used for generating ‘simple’ diagnostic messages
-> which are neither warnings nor errors, but nevertheless
-> represented as conditions.  Unlike warnings and errors, a final
-> newline is regarded as part of the message, and is optional.  The
-> default handler sends the message to the ‘stderr()’ connection.
-
-In `tool_exec(list(adr = NULL, bool = TRUE, coorsys = NULL, dataset = NULL,...`  :
-
-An R geoprocessing script is provided a list of values, with the names set to the parameter names, and any empty values set to `NULL`.
-
-Data Types Mapping
-==================
+Data Types
+==========
 
 ArcGIS type | R type | example value
 ----------- | ------ | -------------
@@ -72,3 +43,33 @@ Potential future additions:
 
  - [coded value domains](http://desktop.arcgis.com/en/desktop/latest/manage-data/domains/creating-new-attribute-domains-creating-a-new-code.htm)
  - raster data
+
+
+Geoprocessing background
+========================
+
+ - [Geoprocessing environment settings](http://pro.arcgis.com/en/pro-app/tool-reference/environment-settings/what-is-a-geoprocessing-environment.htm)
+ - [Writing messages in script tools](http://desktop.arcgis.com/en/desktop/latest/analyze/creating-tools/writing-messages-in-script-tools.htm)
+ - [Controlling the progress dialog box](http://desktop.arcgis.com/en/desktop/latest/analyze/creating-tools/controlling-the-progress-dialog-box.htm)
+
+Messages comparison:
+
+R method | ArcPy method
+-------- | ------------
+`arc.progress_pos()` | `arcpy.SetProgressPosition()`
+`arc.progress_msg()` | `arcpy.SetProgressorLabel()`
+`print()` or `cat()` | `arcpy.AddMessage()`
+`warning()` | `arcpy.AddWarning()`
+`stop()` | `arcpy.AddError()`
+`message()` | `arcpy.AddWarning()`
+
+From R:
+> ‘message’ is used for generating ‘simple’ diagnostic messages
+> which are neither warnings nor errors, but nevertheless
+> represented as conditions.  Unlike warnings and errors, a final
+> newline is regarded as part of the message, and is optional.  The
+> default handler sends the message to the ‘stderr()’ connection.
+
+In `tool_exec(list(adr = NULL, bool = TRUE, coorsys = NULL, dataset = NULL,...`  :
+
+An R geoprocessing script is provided a list of values, with the names set to the parameter names, and any empty values set to `NULL`.
