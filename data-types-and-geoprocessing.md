@@ -1,25 +1,6 @@
 Data Types
 ==========
 
-ArcGIS type | R type | example value
------------ | ------ | -------------
-Address Locator | Character | `Address Locators\\MGRS`
-Any | Character
-Boolean | Logical
-Coordinate System | Character | full WKT text example<sup>1</sup>
-Dataset | Character |  `"C:\\workspace\\projects\\New_Shapefile.shp"`
-Date | Character | `"5/6/2015 2:21:12 AM"`
-Double | Numeric | 22.8791827391
-Extent | Vector (xmin, ymin, xmax, ymax) | c(0, -591.561938958707, 1000, 992)
-Field | Character
-Folder | Character | full path, directly usable with file.info, file.exists, etc
-Long | Long | 19827398L
-String | Character
-Text File | Character | full path
-Workspace | Character | full path
-
-1. `"PROJCS[\"WGS_1984_UTM_Zone_19N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-69.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"`
-
 [R basic data types](http://www.r-tutor.com/r-introduction/basic-data-types)
 
  - Numeric
@@ -39,11 +20,32 @@ Workspace | Character | full path
  - Fields of type raster
  - Geometry
 
+A cross walk between commonly used ArcGIS and R data types:
+
+ArcGIS type | R type | example value
+----------- | ------ | -------------
+Address Locator | Character | `Address Locators\\MGRS`
+Any | Character
+Boolean | Logical
+Coordinate System | Character | full WKT text example<sup>1</sup>
+Dataset | Character |  `"C:\\workspace\\projects\\New_Shapefile.shp"`
+Date | Character | `"5/6/2015 2:21:12 AM"`
+Double | Numeric | 22.8791827391
+Extent | Vector (xmin, ymin, xmax, ymax) | c(0, -591.561938958707, 1000, 992)
+Field | Character
+Folder | Character | full path, directly usable with file.info, file.exists, etc
+Long | Long | 19827398L
+String | Character
+Text File | Character | full path
+Workspace | Character | full path
+
+1. `"PROJCS[\"WGS_1984_UTM_Zone_19N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",-69.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"`
+
+
 Potential future additions:
 
  - [coded value domains](http://desktop.arcgis.com/en/desktop/latest/manage-data/domains/creating-new-attribute-domains-creating-a-new-code.htm)
  - raster data
-
 
 Geoprocessing background
 ========================
